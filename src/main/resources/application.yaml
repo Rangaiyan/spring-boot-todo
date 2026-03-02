@@ -3,7 +3,7 @@ spring:
     name: todo
 
   datasource:
-    url: jdbc:postgresql://localhost:5432/todo_db
+    url: jdbc:postgresql://localhost:5432/todo_db?currentSchema=todo_schema
     username: todo_user
     password: password
     driver-class-name: org.postgresql.Driver
